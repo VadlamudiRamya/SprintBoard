@@ -2,7 +2,7 @@
 
 Track work as **Project → User Story → Task**, for teams of about 3–10 people.
 
-![Backlog view](docs/screenshots/backlog.png)
+![Watch the demo with voice narration](docs/screenshots/demo.mp4)
 
 ## Features
 
