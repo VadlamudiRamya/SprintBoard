@@ -1,0 +1,13 @@
+# Render.com blueprint: New > Blueprint > pick this repository.
+# The free plan has no persistent disk, so data resets on redeploy or restart. Fine for a demo.
+services:
+  - type: web
+    name: sprintboard
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: REGISTRATION_CODE
+        generateValue: true
+      - key: TRUST_PROXY
+        value: "1"
