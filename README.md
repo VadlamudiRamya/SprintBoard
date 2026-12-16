@@ -4,6 +4,10 @@ Track work as **Project → User Story → Task**, for teams of about 3–10 peo
 
 ## Demo video
 
+
+https://github.com/user-attachments/assets/1418296c-1d42-40b9-9a68-ae836c974a13
+
+
 ## Features
 
 - Accounts with sign-in; per-project **owner** and **member** roles
