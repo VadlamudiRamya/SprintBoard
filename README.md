@@ -3,7 +3,7 @@
 Track work as **Project → User Story → Task**, for teams of about 3–10 people.
 
 ## Demo video
-
+https://github.com/VadlamudiRamya/SprintBoard/blob/main/docs/screenshots/demo.mp4
 
 
 ## Features
